@@ -1,0 +1,39 @@
+{
+  "name": "RemoteTV",
+  "identifier": "com.remotetv.source.repo",
+  "subtitle": "A fast remote for Android TV and Google TV boxes, with live typing.",
+  "iconURL": "https://raw.githubusercontent.com/NeverlandENR/remotetv-releases/main/icon.png",
+  "sourceURL": "https://raw.githubusercontent.com/NeverlandENR/remotetv-releases/main/repo.json",
+  "tintColor": "#34D399",
+  "apps": [
+    {
+      "name": "RemoteTV",
+      "bundleIdentifier": "com.remotetv.app",
+      "developerName": "NeverlandENR",
+      "subtitle": "A fast remote for Android TV and Google TV boxes, with live typing.",
+      "localizedDescription": "A fast remote for Android TV and Google TV boxes, with live typing.",
+      "iconURL": "https://raw.githubusercontent.com/NeverlandENR/remotetv-releases/main/icon.png",
+      "tintColor": "#34D399",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-24",
+          "localizedDescription": "Fixes pairing, connection and widget buttons. Adds live typing: letters appear on the TV as you type.",
+          "downloadURL": "https://github.com/NeverlandENR/remotetv-releases/releases/download/v1.1.0/RemoteTV.ipa",
+          "size": 985626,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "RemoteTV connects directly to your Xiaomi Android TV box over your local Wi-Fi network for instant remote control."
+        }
+      }
+    }
+  ],
+  "news": []
+}
